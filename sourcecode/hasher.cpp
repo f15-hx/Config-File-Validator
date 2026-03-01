@@ -1,4 +1,3 @@
-//Written By Mehik 2504555
 #include "../header/hasher.h"
 #include <fstream>
 #include <sstream>

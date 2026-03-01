@@ -1,4 +1,3 @@
-//Written By Mehik 2504555
 #ifndef HASHER_H
 #define HASHER_H
 #include <string>

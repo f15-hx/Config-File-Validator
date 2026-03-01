@@ -1,4 +1,3 @@
-//Written By Hajra Ashfaq 2504513
 #ifndef READER_H
 #define READER_H
 //Includes JSON Library

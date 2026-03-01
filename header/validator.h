@@ -1,4 +1,3 @@
-//Written By Alveena Shahid 2504564
 #ifndef VALIDATOR_H
 #define VALIDATOR_H
 #include "json.hpp"

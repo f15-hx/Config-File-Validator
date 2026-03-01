@@ -1,4 +1,3 @@
-//Written By Alveena Shahid 2504564
 #include "../header/validator.h"
 #include <iostream>
 using namespace std;

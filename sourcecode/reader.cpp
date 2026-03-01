@@ -1,4 +1,3 @@
-//Written By Hajra Ashfaq 2504513
 #include "../header/reader.h"
 #include "../header/json.hpp"
 #include <fstream>
